@@ -51,5 +51,5 @@ Sample Superstore Dataset (CSV format)
 ---
 
 ## 👩‍💻 Author
-Your Name  
+Dipika J  
 Data Analytics Intern
